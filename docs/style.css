@@ -1,0 +1,25 @@
+/* The colors that only this page has. page.css has the rest. */
+@import "page.css";
+:root {
+  --ink: #2b1a10;
+  --page: #f6e3b4;
+  --title: #b3261e;
+  --accent: #c9822b;
+  --action: #b3261e;
+  --action-hover: #8a1a14;
+  --link: #9a2018;
+  --line: #d8bd84;
+  --quiet: #6a5442;
+  --drop: #fff8e6;
+  --drop-over: #fbe9bd;
+  --ready: #8fd14f;
+}
+body {
+  background:
+    linear-gradient(#2b1a1012 2px, transparent 2px) 0 0 / 100% 24px,
+    linear-gradient(90deg, #2b1a1012 2px, transparent 2px) 50% 0 / 24px 100%,
+    var(--page);
+}
+h1 b { color: var(--ink); }
+table { width: 100%; margin: 0 0 .7rem; border-collapse: collapse; }
+th, td { padding: .35rem .5rem .35rem 0; border-bottom: 2px solid var(--line); text-align: left; vertical-align: top; }

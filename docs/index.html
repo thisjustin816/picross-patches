@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mario's Picross Restoration</title>
+<meta name="description" content="Build Mario's Picross with the 12 puzzles that only Japan had, from the US and Japanese ROMs, in the browser.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath fill='%23fff8e6' stroke='%232b1a10' d='M.5.5h15v15H.5z'/%3E%3Cpath fill='%23b3261e' d='M3 3h5v5H3zm5 5h5v5H8z'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1>Mario's Picross <b>Restoration</b></h1>
+  <p class="lead">The US game with the 12 puzzles that only Japan had, a Time Trial grid, and Super Game Boy colors on a Game Boy Color.</p>
+
+  <section aria-labelledby="make">
+    <h2 id="make">Make the ROM</h2>
+    <p>Add an unmodified ROM of each game. The files stay on this device. Nothing is uploaded.</p>
+    <label id="drop">
+      <input type="file" id="files" multiple>
+      <strong>Choose the ROMs</strong>
+      <span>or drop them here, together or one at a time</span>
+    </label>
+    <ul id="games"></ul>
+    <div id="problems" role="alert"></div>
+    <p id="status" role="status"></p>
+    <a id="save" hidden></a>
+  </section>
+
+  <section aria-labelledby="puzzles">
+    <h2 id="puzzles">Where the puzzles are</h2>
+    <table>
+      <tr><th>Course</th><th>Restored puzzles</th></tr>
+      <tr><td>Easy, Level 9</td><td>2</td></tr>
+      <tr><td>Kinoko, Level 9</td><td>6</td></tr>
+      <tr><td>Star, Level 9</td><td>1</td></tr>
+      <tr><td>Time Trial, row 9 of the grid</td><td>3</td></tr>
+    </table>
+  </section>
+
+  <section aria-labelledby="changes">
+    <h2 id="changes">What else is new</h2>
+    <ul class="plain">
+      <li>Time Trial opens on a grid. Pick a puzzle, or pick RANDOM to draw one of the 67.</li>
+      <li>A solved Time Trial puzzle gets a check mark, its best time, and its picture on the grid.</li>
+      <li>A Game Boy Color shows the Super Game Boy's colors, with the logo from its border on the title screen.</li>
+      <li>The names of 29 puzzles and a line in How to Play are corrected.</li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="saves">
+    <h2 id="saves">Saves</h2>
+    <p>Saves from the original US game and from Restoration v1.0 both work. Back up the save, then give a copy the new game's name and keep the save's extension.</p>
+    <p>Bonus puzzles solved in v1.0 stay solved in their new places.</p>
+  </section>
+  <footer>Restoration by thisjustin816, with code written by Claude. A fan project, not affiliated with Nintendo, Jupiter, or Ape. No ROMs are included.</footer>
+</main>
+<script type="module" src="page.js"></script>
+</body>
+</html>
