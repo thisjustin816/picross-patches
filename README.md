@@ -1,15 +1,17 @@
 # Picross patches
 
-Patches for the two Picross games on the Game Boy. On a Game Boy Color, each game has the colors
-that it shows on a Super Game Boy.
+Patches for Mario's Picross, Picross 2, and Pokémon Picross. On a Game Boy Color, Mario's
+Picross and Picross 2 use Nintendo's Super Game Boy colors. The Pokémon Picross addendum
+revises the English text.
 
 | Patch | What it adds | ROMs it needs |
 | --- | --- | --- |
 | [Mario's Picross v2.0](https://github.com/thisjustin816/picross-patches/releases/tag/marios-picross-v2.0) | a Time Trial grid, Super Game Boy colors, and corrected English texts | the US and Europe game |
 | [Mario's Picross Restoration v2.0](https://github.com/thisjustin816/picross-patches/releases/tag/marios-picross-restoration-v2.0) | all of that, and the 12 puzzles that only Japan had | the US and Europe game, and the Japanese one |
 | [Picross 2 v1.3](https://github.com/thisjustin816/picross-patches/releases/tag/picross2-v1.3) | Super Game Boy colors, corrected English texts, and the Japanese Quick Picross puzzles | the Japanese game with Zed's English translation |
+| [Pokémon Picross English Translation Addendum v1.0](https://github.com/thisjustin816/picross-patches/releases/tag/pokemon-picross-addendum-v1.0) | revised dialogue, tutorial instructions, printer messages, and four Safari Album captions | the game with LeonarthCG's English translation v1.2.1 |
 
-No ROMs are included. Each release says what happens to old saves and how the patch was tested.
+No ROMs are included. See each release for instructions and test notes.
 
 > The patches and the page were developed with Claude.
 
@@ -37,6 +39,13 @@ translation replaced them.
 Every text it changes is listed, with the Japanese beside it, in the
 [notes for v1.2](https://github.com/thisjustin816/gameboy-homebrew-patches/blob/main/picross2/NOTES.md).
 
+## Pokémon Picross
+
+Apply [LeonarthCG's English translation v1.2.1](https://github.com/LeonarthCG/POKEPICROSS_Translation/releases/tag/1.2.1)
+first, then apply the BPS from `Pokemon-Picross-English-Addendum.zip` to the translated game.
+The translated game's CRC32 is `28D15A83`. After the addendum, it is `AFE84766`.
+The ZIP includes instructions and emulator test notes.
+
 ## ROMs
 
 | ROM | SHA-1 |
@@ -55,7 +64,8 @@ Every text it changes is listed, with the Japanese beside it, in the
 
 ## Files
 
-[`patches/`](patches/) has the patch files of the releases. [`docs/`](docs/) is the Restoration's
+[`patches/`](patches/) has the patch files for Mario's Picross and Picross 2. The Pokémon
+Picross ZIP is attached to its release. [`docs/`](docs/) is the Restoration's
 page. It takes the puzzles from the Japanese ROM, and makes the new screens and the logo from the
 pictures in the US one, so it holds none of them.
 
@@ -70,7 +80,7 @@ pictures in the US one, so it holds none of them.
 To run the page on a computer, start `python3 -m http.server -d docs` and open
 <http://localhost:8000>.
 
-The tests apply every patch and make the Restoration with the page's code, then compare the
+The tests apply the patches in `patches/` and make the Restoration with the page's code, then compare the
 SHA-1s. They need Node.js 22 and the ROMs, and skip what has no ROM:
 
 ```bash
@@ -87,6 +97,7 @@ and [Picross 2 v1.2](https://github.com/thisjustin816/gameboy-homebrew-patches/r
 ## Credits
 
 - Patches by thisjustin816, with code written by Claude.
+- Pokémon Picross was translated into English by LeonarthCG.
 - The English translation of Picross 2 is hacking by Zed, and translating by Google and Bing
   Translate with help from Seihen, with a Quick Picross suggestion from KingMike.
 - Mario's Picross (1995) and Picross 2 (1996) were made by Jupiter and Ape, and published by
